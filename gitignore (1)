@@ -1,0 +1,10 @@
+# Generated data and database (recreate with generate_data.py and the notebook)
+*.db
+users.csv
+transactions.csv
+experiment.csv
+
+# Python / Jupyter
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
